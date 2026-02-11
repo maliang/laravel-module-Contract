@@ -1,0 +1,24 @@
+{
+    "name": "Contract",
+    "alias": "contract",
+    "description": "合同管理模块",
+    "keywords": ["contract", "erp"],
+    "version": "1.0.0",
+    "type": "business",
+    "priority": 0,
+    "source": "local",
+    "market_id": null,
+    "repository": null,
+    "requires": ["Member", "CRM"],
+    "license": {
+        "type": "free",
+        "key": null,
+        "domains": null,
+        "expires_at": null
+    },
+    "providers": [
+        "Modules\\Contract\\Providers\\ContractServiceProvider",
+        "Modules\\Contract\\Providers\\RouteServiceProvider"
+    ],
+    "files": []
+}
